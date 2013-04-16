@@ -6,7 +6,7 @@ The diagram is not created just for fun, it is the real system. You can create r
 Also, by separating system building and component implementation, It naturally separates design and implementation stage, breaks down tasks by component and encourages reuse. More benefits are:
 
 1. Allow developer think/work/communicate
-•At component level instead of code level - yes we hate looking at the code,especially others code
+1.1 At component level instead of code level - yes we hate looking at the code,especially others code
 •From biz logic perspective instead of code perspective - a natural result when we level up from code
 2. Provide flexible way of system building
 •Rich components: processor, converter, validator, locator
