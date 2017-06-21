@@ -1,4 +1,4 @@
-以下是一个具体用户在实际使用中的案例和反馈：
+以下是一个具体用户在实际使用中的案例
 
 ## 简单模型
 ![uc1](https://github.com/hejiehui/xUnit/blob/master/doc/uc1.png)
