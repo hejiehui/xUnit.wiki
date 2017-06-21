@@ -32,11 +32,19 @@ Demo包含了简单的示例，方便大家迅速的上手。并展示了缺省�
 
 [DefaultUnitImpl](https://github.com/hejiehui/xUnit/blob/master/com.xrosstools.xunit/src/com/xrosstools/xunit/impl/DefaultUnitImpl.java)
 
+DefaultUnitImpl通过定义PROP_KEY开头的静态String常量来提供可以被编辑器识别和显示。如果行为组件是DefaultUnitImpl，则编辑器会如下显示其属性值：
+
+![DefaultUnitImpl可编辑属性](https://github.com/hejiehui/xUnit/blob/master/doc/defaultImplProp.png) 
+
+
 DefaultUnitImpl的缺省功能包括：
 
 ## 缺省的Validator和Locator实现
 * 允许指定按照Context里面特定字段做validate或locate。需要指定evaluateField。运行时，先根据给出的字段名去匹配符合java bean命名规范的getter，如果找不到则按照字段名直接访问Context里面对应的属性。
 * 允许指定调用Context里面特定方法做validate或locate。需要指定evaluateMethod。运行时，根据给出的名字调用对应的Context里面的方法
+
+## 设置validate的缺省值
+需要指定validateDefault属性。运行时，在没有指定validate需要的属性或者方法的时候，直接返回该值。
 
 ## 作为Processor和Converter时显示特定信息
 ### 显示给定的信息
@@ -45,8 +53,6 @@ DefaultUnitImpl的缺省功能包括：
 ### 显示应用级别属性
 需要指定showApplicationProperties属性。属性名之间","隔开。
 
-## 设置validate的缺省值
-需要指定validateDefault属性。运行时，在没有指定validate需要的属性或者方法的时候，直接返回该值。
-
 具体实际效果可以参考：
+
 [单元测试](https://github.com/hejiehui/xUnit/blob/master/com.xrosstools.xunit.sample/src/test/java/com/xrosstools/xunit/sample/unit/DefaultUnitImplTest.java)
