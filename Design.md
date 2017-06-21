@@ -3,7 +3,7 @@
 
 input --> process --> output。
 
-依据这种抽象，xunit把输入数据/输出数据抽象为Context接口。
+由于input和output从数据本身的属性来看没有本质区别，xunit把输入数据/输出数据统一抽象为Context接口。
 
 	package com.xrosstools.xunit;
 
@@ -11,11 +11,15 @@ input --> process --> output。
 	
 	}
 
-把输入到输出之间的转化行为定义为Converter接口。由于Converter接口定义了行为，因此又称为行为组件。Converter的工作是把输入Context转化为输出Context。
+接着把输入到输出之间的转化行为定义为接口，这种接口称为行为组件。
+
+最基本的Converter接口，其工作就是把输入Context转化为输出Context。
 
 如果输入与输出是相同的具体类型（Context的具体实现类），则Converter接口可以简化为Processor接口。即仅仅接收输入Context，但没有返回值。Processor一般对输入的Context的内部属性做处理。
 
-将不同的Converter和Processor依次串联起来，让Context从第一个处理单元一直流动到最后一个处理单元，可以完成一系列动作，这种对单元的组装就是结构组件Chain。
+由于功能的划分，需要将多个行为组件组合成为更大的结构，这种结构称为结构组件。
+
+将不同的Converter或Processor依次串联起来，让Context从第一个处理单元一直流动到最后一个处理单元，以此完成一系列动作，这种最基本的结构就是结构组件Chain。
 
 如果需要在两个行为组件之间选择一个，则需要对Context进行判断，这种封装了判断的行为组件就是Converter的另外一个变种Validator。Validator对Context进行判断操作，返回的是一个Boolean类型的输出。有了Validator，即可以组合成BiBranch这种结构组件。
 
@@ -73,14 +77,14 @@ xunit的组件可以分为行为组件和结构组件。行为组件定义针对
 ![chain](https://github.com/hejiehui/xUnit/blob/master/doc/chain.PNG)
 
 ### if-else
-通过Validator决定调用内部那个unit
+通过Validator决定调用内部那个unit。也即BiBranch
 ![ifelse](https://github.com/hejiehui/xUnit/blob/master/doc/if-else.PNG)
 
 ### branch
 通过Locator判断调度内部那个unit
 ![branch](https://github.com/hejiehui/xUnit/blob/master/doc/branch.PNG)
 
-### while
+### while loop
 通过Validator判断的while结构
 ![while](https://github.com/hejiehui/xUnit/blob/master/doc/while.PNG)
 
