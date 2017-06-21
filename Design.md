@@ -127,4 +127,4 @@ xunit的组件可以分为行为组件和结构组件。行为组件定义针对
 
 如果Chain的行为模式是Processor，而Chain中包含Converter，则Converter的convert方法会被调用，但是转化的输出Context则会被丢弃。最开始输入的Context会传递到下一个单元。
 
-[逻辑实现]()
+[逻辑实现](https://github.com/hejiehui/xUnit/blob/master/com.xrosstools.xunit/src/com/xrosstools/xunit/impl/BaseCompositeImpl.java)
