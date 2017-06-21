@@ -138,6 +138,9 @@ xunit的组件可以分为行为组件和结构组件。行为组件定义针对
 
     public static final String PROP_KEY_VALIDATE_DEFAULT = "validateDefault";
 
+这些属性在编辑器中可以显示出来：
+
+![DefaultUnitImpl可编辑属性](https://github.com/hejiehui/xUnit/blob/master/doc/defaultImplProp.png) 
 
 这样做的好处是可以让组件自解释，方便其他用户集成。当然没有定义，用户也可以在任何时候自行创建。
 
