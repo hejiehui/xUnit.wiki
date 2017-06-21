@@ -123,6 +123,22 @@ xunit的组件可以分为行为组件和结构组件。行为组件定义针对
 ## 属性自动识别
 任何组件只要定义了PROP_KEY开头的静态String常量，则在通过编辑器打开后，其定义的常量的内容可以被编辑器识别和显示为该组件可配置的属性。这些属性会通过UnitPropertiesAware接口在组件被创建时设置进去。
 
+例如DefaultUnitImpl的属性定义：
+
+     * public static final String constant with name start with PROP_KEY will be displayed 
+     * in "Set property" context menu
+     */
+    public static final String PROP_KEY_SHOW_MESSAGE = "showMessage";
+    public static final String PROP_KEY_SHOW_FIELDS = "showFields";
+    public static final String PROP_KEY_SHOW_APP_PROP = "showApplicationProperties";
+    
+    // The method take higher priority
+    public static final String PROP_KEY_EVALUATE_METHOD = "evaluateMethod";
+    public static final String PROP_KEY_EVALUATE_FIELD = "evaluateField";
+
+    public static final String PROP_KEY_VALIDATE_DEFAULT = "validateDefault";
+
+
 这样做的好处是可以让组件自解释，方便其他用户集成。当然没有定义，用户也可以在任何时候自行创建。
 
 ## 结构不一至处理
