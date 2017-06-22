@@ -24,7 +24,16 @@ repository
 # Demo project
 Demo包含了简单的示例，方便大家迅速的上手。并展示了缺省实现的众多功能。
 
+## [LotteryDrawSample](https://github.com/hejiehui/xUnit/blob/master/com.xrosstools.xunit.sample/src/main/java/com/xrosstools/xunit/sample/LotteryDrawSample.java)
+演示了如何利用缺省单元实现，以最小的开发工作量完成一个实际的功能。
+
+## [ReferenceTest](https://github.com/hejiehui/xUnit/blob/master/com.xrosstools.xunit.sample/src/main/java/com/xrosstools/xunit/sample/ReferenceTest.java)
+演示了如何引用外部或内部的其他单元定义
+
 [Demo](https://github.com/hejiehui/xUnit/tree/master/com.xrosstools.xunit.sample)
+
+## [XunitBasicTest](https://github.com/hejiehui/xUnit/blob/master/com.xrosstools.xunit.sample/src/test/java/com/xrosstools/xunit/sample/unit/XunitBasicTest.java)
+演示了一般单元的使用方法
 
 # Default实现
 为了方便大家迅速上手，在编辑器里面添加的每一个行为组件和结构组件都有缺省的实现。
