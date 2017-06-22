@@ -120,6 +120,21 @@ xunit的组件可以分为行为组件和结构组件。行为组件定义针对
 
 ![adapter](https://github.com/hejiehui/xUnit/blob/master/doc/adaptor.PNG)
 
+## 单元引用
+如果流程图比较复杂，可以把图的某些部分抽离出来成为单独的图，然后再原图上进行引用。xunit会缺省的把与当前xunit文件同一个目录下的其他xunit文件识别出来作为可以选择的模块。
+
+例如：
+
+![refer](https://github.com/hejiehui/xUnit/blob/master/doc/refere_to_module.png) 
+
+如果这个单元已经选择了某个xunit文件，则会在已选择的模块前面显示标记。
+![refer](https://github.com/hejiehui/xUnit/blob/master/doc/refere_to_module_ext.png) 
+
+如果要选择的模块与当前文件不是同一个目录，可以通过“Reference to module”对话框指定具体路径。
+
+选择了某个模块后，其内部可选的单元会都列出来。已经选上的会有标记
+![refer](https://github.com/hejiehui/xUnit/blob/master/doc/refere_to_unit.png) 
+
 ## 属性自动识别
 任何组件只要定义了PROP_KEY开头的静态String常量，则在通过编辑器打开后，其定义的常量的内容可以被编辑器识别和显示为该组件可配置的属性。这些属性会通过UnitPropertiesAware接口在组件被创建时设置进去。
 
