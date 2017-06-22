@@ -135,6 +135,9 @@ xunit的组件可以分为行为组件和结构组件。行为组件定义针对
 选择了某个模块后，其内部可选的单元会都列出来。已经选上的会有标记
 ![refer](https://github.com/hejiehui/xUnit/blob/master/doc/refere_to_unit.png) 
 
+如果没有选择任何外部模块，缺省情况下会显示当前模块所有可以被当前被选中的单元引用的单元
+![refer](https://github.com/hejiehui/xUnit/blob/master/doc/refere_to_unit_same.png) 
+
 ## 属性自动识别
 任何组件只要定义了PROP_KEY开头的静态String常量，则在通过编辑器打开后，其定义的常量的内容可以被编辑器识别和显示为该组件可配置的属性。这些属性会通过UnitPropertiesAware接口在组件被创建时设置进去。
 
