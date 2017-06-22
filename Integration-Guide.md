@@ -53,6 +53,9 @@ DefaultUnitImpl的缺省功能包括：
 ### 显示应用级别属性
 需要指定showApplicationProperties属性。属性名之间","隔开。
 
+## 意义
+如果用户提供定义良好的Context，这个缺省实现可以提供Valiator和Locator的功能。相当于覆盖了包括Processor和Converter在内的四个行为组件的50%功能。用户可以仅仅专注于Processor和Converter的开发，从而减少工作量，带来开发效率的提升。
+
 具体实际效果可以参考：
 
 [单元测试](https://github.com/hejiehui/xUnit/blob/master/com.xrosstools.xunit.sample/src/test/java/com/xrosstools/xunit/sample/unit/DefaultUnitImplTest.java)
