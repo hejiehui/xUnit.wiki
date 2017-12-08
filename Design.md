@@ -74,22 +74,27 @@ xunit的组件可以分为行为组件和结构组件。行为组件定义针对
 
 ### chain
 对内部的unit顺序调度处理。Context将被顺序处理。
+
 ![chain](https://github.com/hejiehui/xUnit/blob/master/doc/chain.PNG)
 
 ### if-else
 通过Validator决定调用内部那个unit。也即BiBranch
+
 ![ifelse](https://github.com/hejiehui/xUnit/blob/master/doc/if-else.PNG)
 
 ### branch
 通过Locator判断调度内部那个unit
+
 ![branch](https://github.com/hejiehui/xUnit/blob/master/doc/branch.PNG)
 
 ### while loop
 通过Validator判断的while结构
+
 ![while](https://github.com/hejiehui/xUnit/blob/master/doc/while.PNG)
 
 ### do while loop
 通过Validator判断的do while结构
+
 ![dowhile](https://github.com/hejiehui/xUnit/blob/master/doc/do-while.PNG)
 
 ### decorator
