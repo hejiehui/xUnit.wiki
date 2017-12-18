@@ -19,11 +19,8 @@
 
 ### Context设计思路和如何封装？ Context作为资源链，以往有系统将其设计为树状结构，比如：
     RootContext（根）
-
           |-------ChannelContext（渠道）
-
                        |-----------SessionContext（会话）
-
                                        |-------Context（服务）
 
 从下级节点往上级节点进行数据查找和操作，服务级Context（业务流程中使用）在流程完成后自动销毁，无状态。
