@@ -202,7 +202,7 @@ factory的缓存留给用户处理
 
 目前是这样，所以如果不实现这个接口，即使定义了属性也不会起作用，后面可能考虑用反射的方式处理
 
-### 结构不一至处理
+### 结构不一致处理
 “如果Chain的行为模式是Converter，而Chain中包含Processor，则Processor的输入Context会当作Convert的结果传递到下一个单元。”
 “如果Chain的行为模式是Processor，而Chain中包含Converter，则Converter的convert方法会被调用，但是转化的输出Context则会被丢弃。最开始输入的Context会传递到下一个单元。”
 这两点该如何理解？
