@@ -1,4 +1,6 @@
 # 编辑方法
+编辑的出发点是尽可能简单，灵活。
+
 ## 添加组件
 在工具栏单击需要的组件，再单击需要添加到的目的组件的空白地方。无需拖动。
 
@@ -9,19 +11,22 @@
 
 比如，单击Validator，再单击任何一个processor/converter（无论是单独的还是一个组合），即可形成一个bibranch。
 
-具体规则如下
-Validator + Unit = bibranch
-Locator + Unit = branch
-start + Unit = while loop
-end + Unit = do while loop
-procsssor + processor = processor chain
-converter + converter = converter chain
+具体规则如下：
+* Validator + Unit = bibranch
+* Locator + Unit = branch
+* start + Unit = while loop
+* end + Unit = do while loop
+* procsssor + processor = processor chain
+* converter + converter = converter chain
+* converter + processor = adapter
+* processor + converter = adapter
+
 
 ## 调整组件顺序
 直接拖动现有组件到合适位置即可。
-chain中的unit是前后拖动，可以插入到最前，最后和中间的任意位置
-bibranch可以上下拖动来调整true/false的单元顺序
-branch可以上下拖动来调整key的单元顺序
+* chain中的unit是前后拖动，可以插入到最前，最后和中间的任意位置
+* bibranch可以上下拖动来调整true/false的单元顺序
+* branch可以上下拖动来调整key的单元顺序
 
 ## 构建蓝图
 你可以一直和PM, PD, QA一起优化修改讨论
