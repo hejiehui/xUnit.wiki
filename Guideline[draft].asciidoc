@@ -208,19 +208,9 @@ factory的缓存留给用户处理
 
 这就是内部缺省的对processor和converter的adapter实现方式。如果chain是converter，而里面有processor，按照converterchain的定义，里面每个unit都应该是converter，而当前这个确是processor，按照正常处理，应该把这个processor用一个adapter包装起来，包装为converter，但由于这个是普遍的现象，因此就通过这种方式做通用处理。把processor看作是一个输入和输出都是同一个类型的context的converter。另外一个类似处理
 
-### xUnit的Default实现，作为Processor和Converter时显示特定信息需要指定showMessage属性。运行时直接显示给定的内容，显示应用级别属性
-需要指定showApplicationProperties属性。属性名之间","隔开。这两个属性在实际应用中该如何理解和使用？
+### xUnit的Default实现，作为Processor和Converter时显示特定信息需要指定showMessage属性。运行时直接显示给定的内容，显示应用级别属性需要指定showApplicationProperties属性。属性名之间","隔开。这两个属性在实际应用中该如何理解和使用？
+
 Default实现只是为了方便大家在不写代码的情况下，快速构建和运行系统的原型，通过显示提供的字符串的形式，让用户对系统进行调整并让系统表现出真实的互动
 
-### X-Series工具集是否有发展成为开发平台（除Xeda外）的计划？或者，除流程定义外，提供一些其它方面的支持，如：
-（1）数据定义：（2）数据报文：（3）数据字典（4）核心配置文件可视化管理
+### X-Series工具集是否有发展成为开发平台（除Xeda外）的计划？或者，除流程定义外，提供一些其它方面的支持，如：（1）数据定义：（2）数据报文：（3）数据字典（4）核心配置文件可视化管理
 这些都有现成的很好的工具支持。所以我就不做了。我提供工具的原则是仅提供大家的盲点或者都没有的功能。如果是已有功能，我就不凑热闹了
-
-
-
-
-
-
-
-
-
