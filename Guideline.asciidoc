@@ -186,12 +186,15 @@ factory的缓存留给用户处理
 ## 组件设计相关问题
 ### 开始和结束组件如何定位？在一个流程中，开始和结束组件是否是必须要配置的组件？
 如果是xunit，则不用，只是为了遵循这些图的惯例而提供显示上面的开始结束节点。如果是状态机，用户可以在开始结束节点提供触发器
+
 ### adapter组件，如何理解“将某种unit的行为转换为另一种”？
 比如你手头只有processor的class而没有代码，或者你懒得写，而你需要的步骤是converter，你可以通过adapter提供converter的行为，内部调用之前的processor，并做你需要的额外处理
+
 ### 属性自动识别：如何理解“任何组件只要定义了PROP_KEY开头的静态String常量，则在通过编辑器打开后，其定义的常量的内容可以被编辑器识别和显示为该组件可配置的属性。这些属性会通过UnitPropertiesAware接口在组件被创建时设置进去。”？
 你定义一个processor，里面定义个PROP_KEY_abc = “abc”，在xunit编辑器里面如果将这个class绑定到某个processor，在属性栏里面就会有abc这个属性，这只是一个定义什么属性可以设置的契约
 
 ### 在每个组件中，如果需要获取属性的值，是否都需要各自独立实现UnitPropertiesAware接口的setUnitProperties(Map<String, String> arg0)方法？如：
+
     @Override
     public void setUnitProperties(Map<String, String> arg0) {
     	testValue = Double.parseDouble(arg0.get(PROP_KEY_TESTFILED));
