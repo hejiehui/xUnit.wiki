@@ -1,7 +1,27 @@
 # 编辑方法
-直接选择需要的组件，点击编辑器特定的区域
+## 添加组件
+在工具栏单击需要的组件，再单击需要添加到的目的组件的空白地方。无需拖动。
 
-点击和对象组合 – E.g. Validator + Unit = if/else structure
+比如在一个processor chain里面再增加一个processor，可以单击processor，再单击需要添加到的chain的单元之间的空白地方。
+
+## 修改结构
+有时候想给现有组件添加新的分支或改变原来的结构，此时可以通过对象组合的方式实现结构变更。操作步骤是在工具栏单击需要的组件，再单击需要添加到的地方。无需拖动。
+
+比如，单击Validator，再单击任何一个processor/converter（无论是单独的还是一个组合），即可形成一个bibranch。
+
+具体规则如下
+Validator + Unit = bibranch
+Locator + Unit = branch
+start + Unit = while loop
+end + Unit = do while loop
+procsssor + processor = processor chain
+converter + converter = converter chain
+
+## 调整组件顺序
+直接拖动现有组件到合适位置即可。
+chain中的unit是前后拖动，可以插入到最前，最后和中间的任意位置
+bibranch可以上下拖动来调整true/false的单元顺序
+branch可以上下拖动来调整key的单元顺序
 
 ## 构建蓝图
 你可以一直和PM, PD, QA一起优化修改讨论
