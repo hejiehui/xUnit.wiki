@@ -6,6 +6,18 @@
 
 比如在一个processor chain里面再增加一个processor，可以单击processor，再单击需要添加到的chain的单元之间的空白地方。
 
+比如创建一个包含branch的chain，如图所示的模型，有三种方法：
+
+！[branch in a chain](https://github.com/hejiehui/xross-tools-installer/blob/master/doc/v1.1.1.png)
+
+* 放一个chain到图上面，然后点locator，再点chain中间的那个节点，再加其他的分支到那个结点的上下
+* 放一个chain到图上面，然后点branch，再点chain中你想插入的任意位置
+* 创建任意branch出来后，点选branch的边缘空白处，选中整个branch，再点processor，再点刚才选中的branch
+
+hejiehui 2018/1/29 11:14:01
+如果对顺序不满意，可以拉动节点调节
+
+
 ## 修改结构
 有时候想给现有组件添加新的分支或改变原来的结构，此时可以通过对象组合的方式实现结构变更。操作步骤是在工具栏单击需要的组件，再单击需要添加到的地方。无需拖动。
 
