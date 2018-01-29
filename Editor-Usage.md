@@ -29,7 +29,6 @@
 * 放一个chain到图上面，然后点branch，再点chain中你想插入的任意位置
 * 创建任意branch出来后，点选branch的边缘空白处，选中整个branch，再点processor，再点刚才选中的branch
 
-hejiehui 2018/1/29 11:14:01
 如果对顺序不满意，可以拉动节点调节
 
 ## 调整组件顺序
