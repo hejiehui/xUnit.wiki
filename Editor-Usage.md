@@ -8,7 +8,7 @@
 
 比如创建一个包含branch的chain，如图所示的模型，有三种方法：
 
-！[branch in a chain](https://github.com/hejiehui/xross-tools-installer/blob/master/doc/v1.1.1.png)
+![branch in a chain](https://github.com/hejiehui/xross-tools-installer/blob/master/doc/v1.1.1.png)
 
 * 放一个chain到图上面，然后点locator，再点chain中间的那个节点，再加其他的分支到那个结点的上下
 * 放一个chain到图上面，然后点branch，再点chain中你想插入的任意位置
