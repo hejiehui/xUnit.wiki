@@ -70,6 +70,49 @@ xunit的组件可以分为行为组件和结构组件。行为组件定义针对
     	String getDefaultKey();
     }
 
+### dispatcher
+对Context进行复制，分发，以及合并
+
+    public interface Dispatcher extends Unit{
+        void setCompletionMode(CompletionMode mode);
+        CompletionMode getCompletionMode();
+    
+        void setTimeout(long timeout);
+        long getTimeout();
+    
+        void setTimeUnit(TimeUnit timeUnit);
+        TimeUnit getTimeUnit();
+    
+        Map<String, Context> dispatch(Context inputCtx, Map<String, TaskType> taskInfoMap);
+
+        // For CompletionMode.none, the results will be empty list
+        Context merge(Context inputCtx, List<Context> results);
+    
+        Context onInvokeError(Map<String, Context> dispatchedContexts, Exception exception);
+    
+        Context onTaskError(Context taskCtx, Exception exception);
+    }
+
+每个分支可以指定Task Type属性，目前一共有三种：
+
+* normal：普通的任务，是否必须完成根据CompletionMode来决定
+* mandatory：必须完成的任务，与critical CompletionMode配合
+* standalone：单独执行的任务。无需关注是否完成，不参与dispatcher的merge操作
+
+CompletionMode是并发任务的执行方式，目前有四种：
+
+    public enum CompletionMode {
+        all,
+        any,
+        critical, //全部mandatory执行完毕
+        none;//调用所有的分支并且不等待返回既执行下面的操作
+    }
+
+* all: normal的全部执行完毕
+* any: 任意normal执行完毕
+* critical: 全部mandatory执行完毕
+* none：调用所有的分支并且不等待返回既执行下面的操作
+
 ## 结构组件
 
 ### chain
@@ -86,6 +129,11 @@ xunit的组件可以分为行为组件和结构组件。行为组件定义针对
 通过Locator判断调度内部那个unit
 
 ![branch](https://github.com/hejiehui/xUnit/blob/master/doc/branch.PNG)
+
+### parallel branch
+通过Dispatcher并发调度部分或全部unit
+
+![parallel branch](https://github.com/hejiehui/xUnit/blob/master/doc/parallel-branch.PNG)
 
 ### while loop
 通过Validator判断的while结构
