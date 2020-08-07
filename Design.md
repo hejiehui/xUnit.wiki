@@ -104,8 +104,8 @@ CompletionMode是并发任务的执行方式，目前有四种：
     public enum CompletionMode {
         all,
         any,
-        critical, //全部mandatory执行完毕
-        none;//调用所有的分支并且不等待返回既执行下面的操作
+        critical,
+        none;
     }
 
 * all: normal的全部执行完毕
