@@ -22,10 +22,14 @@
 
 ### 子图1
 ![biz](https://static.oschina.net/uploads/space/2017/0427/181952_P7uy_2915750.png)
+
+引用配置
 ![assign](https://oscimg.oschina.net/oscnet/up-12ae857686a74bfdfddface10ad9e992152.png)
 
 ### 子图2
-![resp](https://github.com/hejiehui/xUnit/blob/master/doc/uc_response.png)
+![resp](https://static.oschina.net/uploads/space/2017/0427/182000_EhrV_2915750.png)
+
+引用配置
 ![assign](https://oscimg.oschina.net/oscnet/up-01604021ed35b49e125281d786b89fd4a9a.png)
 
 ## 不同文件文件案例
