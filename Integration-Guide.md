@@ -45,7 +45,7 @@ Demo包含了简单的示例，方便大家迅速的上手。并展示了缺省�
 
 DefaultUnitImpl通过定义PROP_KEY开头的静态String常量来提供可以被编辑器识别和显示。如果行为组件是DefaultUnitImpl，则编辑器会如下显示其属性值：
 
-![DefaultUnitImpl可编辑属性](https://github.com/hejiehui/xUnit/blob/master/doc/defaultImplProp.png) 
+![DefaultUnitImpl可编辑属性](https://oscimg.oschina.net/oscnet/up-4b1108f2955873f63253465fde9ade04219.png) 
 
 
 DefaultUnitImpl的缺省功能包括：
