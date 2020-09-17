@@ -22,8 +22,7 @@
 * processor + converter = adapter
 
 比如创建一个包含branch的chain，如图所示的模型，有三种方法：
-
-![branch in a chain](https://oscimg.oschina.net/oscnet/up-8ee8812cad5840c2d02cb86dc49cd432e14.png)
+![branch in a chain](https://oscimg.oschina.net/oscnet/up-23d8073b5c7e036a55c247e32e545632c93.png)
 
 * 放一个chain到图上面，然后点locator，再点chain中间的那个节点，再加其他的分支到那个结点的上下
 * 放一个chain到图上面，然后点branch，再点chain中你想插入的任意位置
@@ -40,19 +39,19 @@
 ## 构建蓝图
 你可以一直和PM, PD, QA一起优化修改讨论
 
-![top](https://github.com/hejiehui/xUnit/blob/master/doc/top_design.png)
+![top](https://oscimg.oschina.net/oscnet/up-8ee8812cad5840c2d02cb86dc49cd432e14.png)
 
 ## 创建组件单元
 函数式接口易于实现和测试
 
-![impl](https://github.com/hejiehui/xUnit/blob/master/doc/implement.png)
+![impl](https://oscimg.oschina.net/oscnet/up-b98fdf8c102f1d1da6b64653249a8036e1d.png)
 
 ## 配置
 结合代码和系统蓝图，配置参数
 
-![assigne](https://github.com/hejiehui/xUnit/blob/master/doc/assign.png)
+![assigne](https://oscimg.oschina.net/oscnet/up-7d49aaf5378a354bbb61a6256267978424b.png)
 
 ## 运行
 通过factory load模型文件，创建Contex并调用指定的unit
 
-![run](https://github.com/hejiehui/xUnit/blob/master/doc/run.png)
+![run](https://oscimg.oschina.net/oscnet/up-2e7ed8249698bb3f67d05d0af4efc2084d9.png)
