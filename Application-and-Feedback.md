@@ -1,27 +1,36 @@
 以下是一个具体用户在实际使用中的案例
 
 # 应用案例
-医疗相关创业公司的后台系统
+医疗相关创业公司的后台系统。下面两图显示了主流程的演化过程：
+
+最初的主流程
+
+[main flow1](https://static.oschina.net/uploads/space/2017/0427/181805_lL1U_2915750.png)
+
+最新的主流程
+
+[main flow2](https://static.oschina.net/uploads/space/2017/0427/181932_OpWD_2915750.png)
 
 ## 简单模型
-![uc1](https://github.com/hejiehui/xUnit/blob/master/doc/uc1.png)
+![uc1](https://static.oschina.net/uploads/space/2017/0427/181944_FUrQ_2915750.png)
 
 ## 同一模型文件案例
 同一文件内部可以实现主图和子图引用
 
 ### 主图
-![entry](https://github.com/hejiehui/xUnit/blob/master/doc/uc_entry.png)
+![entry](https://static.oschina.net/uploads/space/2017/0427/181932_OpWD_2915750.png)
 
 ### 子图1
-![biz](https://github.com/hejiehui/xUnit/blob/master/doc/uc_biz.png)
-![assign](https://github.com/hejiehui/xUnit/blob/master/doc/us_biz_assign.png)
+![biz](https://static.oschina.net/uploads/space/2017/0427/181952_P7uy_2915750.png)
+![assign](https://oscimg.oschina.net/oscnet/up-12ae857686a74bfdfddface10ad9e992152.png)
 
 ### 子图2
 ![resp](https://github.com/hejiehui/xUnit/blob/master/doc/uc_response.png)
-![assign](https://github.com/hejiehui/xUnit/blob/master/doc/uc_response_assign.png)
+![assign](https://oscimg.oschina.net/oscnet/up-01604021ed35b49e125281d786b89fd4a9a.png)
 
 ## 不同文件文件案例
-这个是用户自创的方式，目前的编辑器依据缺省支持
+这个是用户自创的方式，目前编辑器已经支持对不同模型文件的引用。放在这里作为用户自定义工作的一个示例
+
 主图和子图在不同文件，通过通用的dispatcher来实现结合
 
 ### 案例1
