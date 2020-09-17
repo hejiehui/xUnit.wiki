@@ -43,7 +43,7 @@ xunit的组件可以分为行为组件和结构组件。行为组件定义针对
     	void process(Context ctx);
     }
 
-![processor](https://github.com/hejiehui/xUnit/blob/master/doc/processor.PNG)
+![processor](https://oscimg.oschina.net/oscnet/up-d6a71a9bf97e1adde9b31bc1e8d427f3c3c.png)
 
 ### converter
 对传入的context进行转换，转变为新的Context。也可以返回原来的Context
@@ -52,7 +52,7 @@ xunit的组件可以分为行为组件和结构组件。行为组件定义针对
     	Context convert(Context inputCtx);
     }
 
-![converter](https://github.com/hejiehui/xUnit/blob/master/doc/converter.PNG)
+![converter](https://oscimg.oschina.net/oscnet/up-9fa7b28552b1c4f815b556e4139460acce0.png)
 
 ### validator
 对Context进行true或者false的判断
@@ -118,32 +118,32 @@ CompletionMode是并发任务的执行方式，目前有四种：
 ### chain
 对内部的unit顺序调度处理。Context将被顺序处理。
 
-![chain](https://github.com/hejiehui/xUnit/blob/master/doc/chain.PNG)
+![chain](https://oscimg.oschina.net/oscnet/up-ad6a65ac20d568a075af4211ad4c1ac9a60.png)
 
 ### if-else
 通过Validator决定调用内部那个unit。也即BiBranch
 
-![ifelse](https://github.com/hejiehui/xUnit/blob/master/doc/if-else.PNG)
+![ifelse](https://oscimg.oschina.net/oscnet/up-298a8dfd7c7adff16790c3eb2bf8d779e7d.png)
 
 ### branch
 通过Locator判断调度内部那个unit
 
-![branch](https://github.com/hejiehui/xUnit/blob/master/doc/branch.PNG)
+![branch](https://oscimg.oschina.net/oscnet/up-02702165405deccaee568da200e45679a69.png)
 
 ### parallel branch
 通过Dispatcher并发调度部分或全部unit
 
-![parallel branch](https://github.com/hejiehui/xUnit/blob/master/doc/parallel-branch.PNG)
+![parallel branch](https://oscimg.oschina.net/oscnet/up-6d63e1242208f7ef3f501aa0b1cc59e14cf.png
 
 ### while loop
 通过Validator判断的while结构
 
-![while](https://github.com/hejiehui/xUnit/blob/master/doc/while.PNG)
+![while](https://oscimg.oschina.net/oscnet/up-c61c751366007f825280ead87ad3f2e1e2b.png)
 
 ### do while loop
 通过Validator判断的do while结构
 
-![dowhile](https://github.com/hejiehui/xUnit/blob/master/doc/do-while.PNG)
+![dowhile](https://oscimg.oschina.net/oscnet/up-0e9c4bb2065107aaa89dcca3359e5c44b62.png)
 
 ### decorator
 在操作前后处理
@@ -162,7 +162,7 @@ CompletionMode是并发任务的执行方式，目前有四种：
 	    void after(Context ctx);
     }
 
-![decorator](https://github.com/hejiehui/xUnit/blob/master/doc/decorator.PNG)
+![decorator](https://oscimg.oschina.net/oscnet/up-8c8aaeddd6ecc8dc5475f44263d16f7781d.png)
 
 ### adapter
 将某种unit的行为转换为另一种
@@ -171,25 +171,25 @@ CompletionMode是并发任务的执行方式，目前有四种：
     	void setUnit(Unit unit);
     }
 
-![adapter](https://github.com/hejiehui/xUnit/blob/master/doc/adaptor.PNG)
+![adapter](https://oscimg.oschina.net/oscnet/up-e1c8cf0f506b505fde3a8f508119b20d3b0.png)
 
 ## 单元引用
 如果流程图比较复杂，可以把图的某些部分抽离出来成为单独的图，然后再原图上进行引用。xunit会缺省的把与当前xunit文件同一个目录下的其他xunit文件识别出来作为可以选择的模块。
 
 例如：
 
-![refer](https://github.com/hejiehui/xUnit/blob/master/doc/refere_to_module.png) 
+![refer](https://oscimg.oschina.net/oscnet/up-1648bc6c3218845f47d359e2e597d532801.png) 
 
 如果这个单元已经选择了某个xunit文件，则会在已选择的模块前面显示标记。
-![refer](https://github.com/hejiehui/xUnit/blob/master/doc/refere_to_module_ext.png) 
+![refer](https://oscimg.oschina.net/oscnet/up-883da751c52ea898d12fab2d031698a8310.png) 
 
 如果要选择的模块与当前文件不是同一个目录，可以通过“Reference to module”对话框指定具体路径。
 
 选择了某个模块后，其内部可选的单元会都列出来。已经选上的会有标记
-![refer](https://github.com/hejiehui/xUnit/blob/master/doc/refere_to_unit.png) 
+![refer](https://oscimg.oschina.net/oscnet/up-10298ec5b8505ac3516391949414dd10141.png) 
 
 如果没有选择任何外部模块，缺省情况下会显示当前模块所有可以被当前被选中的单元引用的单元
-![refer](https://github.com/hejiehui/xUnit/blob/master/doc/refere_to_unit_same.png) 
+![refer](https://oscimg.oschina.net/oscnet/up-b300e5461e423a5274452bdfe869ae43428.png) 
 
 ## 属性自动识别
 任何组件只要定义了PROP_KEY开头的静态String常量，则在通过编辑器打开后，其定义的常量的内容可以被编辑器识别和显示为该组件可配置的属性。这些属性会通过UnitPropertiesAware接口在组件被创建时设置进去。
@@ -211,7 +211,7 @@ CompletionMode是并发任务的执行方式，目前有四种：
 
 这些属性在编辑器中可以显示出来：
 
-![DefaultUnitImpl可编辑属性](https://github.com/hejiehui/xUnit/blob/master/doc/defaultImplProp.png) 
+![DefaultUnitImpl可编辑属性](https://oscimg.oschina.net/oscnet/up-82c0c2aa7f2013e67e4ec3adbcd80635af7.png) 
 
 这样做的好处是可以让组件自解释，方便其他用户集成。当然没有定义，用户也可以在任何时候自行创建。
 
