@@ -133,7 +133,7 @@ CompletionMode是并发任务的执行方式，目前有四种：
 ### parallel branch
 通过Dispatcher并发调度部分或全部unit
 
-![parallel branch](https://oscimg.oschina.net/oscnet/up-6d63e1242208f7ef3f501aa0b1cc59e14cf.png
+![parallel branch](https://oscimg.oschina.net/oscnet/up-6d63e1242208f7ef3f501aa0b1cc59e14cf.png)
 
 ### while loop
 通过Validator判断的while结构
