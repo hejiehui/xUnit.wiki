@@ -5,11 +5,11 @@
 
 最初的主流程
 
-[main flow1](https://static.oschina.net/uploads/space/2017/0427/181805_lL1U_2915750.png)
+![main flow1](https://static.oschina.net/uploads/space/2017/0427/181805_lL1U_2915750.png)
 
 最新的主流程
 
-[main flow2](https://static.oschina.net/uploads/space/2017/0427/181932_OpWD_2915750.png)
+![main flow2](https://static.oschina.net/uploads/space/2017/0427/181932_OpWD_2915750.png)
 
 ## 简单模型
 ![uc1](https://static.oschina.net/uploads/space/2017/0427/181944_FUrQ_2915750.png)
@@ -34,10 +34,10 @@
 主图和子图在不同文件，通过通用的dispatcher来实现结合
 
 ### 案例1
-![uc1](https://github.com/hejiehui/xUnit/blob/master/doc/uc_user_ref.png)
+![uc1](https://oscimg.oschina.net/oscnet/up-d10d64f28d077abb3b090b5527cf5ba1937.png)
 
 ### 案例2
-![uc2](https://github.com/hejiehui/xUnit/blob/master/doc/uc_station_ref.png)
+![uc2](https://oscimg.oschina.net/oscnet/up-80b991b1d93da6aae7714479f99125af312.png)
 
 # 使用反馈
 这是用户的反馈信息
