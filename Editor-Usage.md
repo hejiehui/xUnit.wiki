@@ -1,7 +1,7 @@
-# Editor usage
+# Design goal of xunit editor
 The xunit editor wants to privide a wonderful user experience, that creating model is as simple and flexible as possible.
 
-## Create model
+# Create xunit model
 Select the location under resources folder, then File -> New -> Xross Unit Model.
 
 ## Add node
@@ -46,13 +46,13 @@ Simply drag the existing components to the appropriate location.
 
 * The unit in Branch can be dragged up and down, just like in the chain
 
-## Build Blueprint
+## Revise Blueprint
 
 Having such diagram, you can easily optimize, modify and discuss with PM, PD, and QA
 
 ![top](https://oscimg.oschina.net/oscnet/up-8ee8812cad5840c2d02cb86dc49cd432e14.png)
 
-## Create node implementation
+## Implement node 
 
 Most xunit components are functional interfaces which are easy to implement and test
 
@@ -64,7 +64,7 @@ Combining implementation to the system blueprint by configure node attributes
 
 ![assigne](https://oscimg.oschina.net/oscnet/up-7d49aaf5378a354bbb61a6256267978424b.png)
 
-## Run with the unit
+# Run with the unit
 Using unit factory to load model file, then create designated unit, invoke the giving unit with Context created
 
 ![run](https://oscimg.oschina.net/oscnet/up-2e7ed8249698bb3f67d05d0af4efc2084d9.png)
