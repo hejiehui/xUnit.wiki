@@ -24,6 +24,10 @@ Demo包含了简单的示例，方便大家迅速的上手。并展示了缺省�
 [XunitBasicTest](https://github.com/hejiehui/xUnit/blob/master/com.xrosstools.xunit.sample/src/test/java/com/xrosstools/xunit/sample/unit/XunitBasicTest.java)
 演示了一般单元的使用方法
 
+## ParallelTest
+[ParallelTest](https://github.com/hejiehui/xUnit/blob/master/com.xrosstools.xunit.sample/src/test/java/com/xrosstools/xunit/sample/unit/ParallelTest.java)
+演示了并发单元的使用方法
+
 # Default实现
 为了方便大家迅速上手，在编辑器里面添加的每一个行为组件和结构组件都有缺省的实现。
 其中所有行为组件都有一个共同的缺省实现:
@@ -33,7 +37,6 @@ Demo包含了简单的示例，方便大家迅速的上手。并展示了缺省�
 DefaultUnitImpl通过定义PROP_KEY开头的静态String常量来提供可以被编辑器识别和显示。如果行为组件是DefaultUnitImpl，则编辑器会如下显示其属性值：
 
 ![DefaultUnitImpl可编辑属性](https://oscimg.oschina.net/oscnet/up-4b1108f2955873f63253465fde9ade04219.png) 
-
 
 DefaultUnitImpl的缺省功能包括：
 
