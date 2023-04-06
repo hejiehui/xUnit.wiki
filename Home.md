@@ -1,5 +1,5 @@
 # Overview
-Xross editor is a system builder that allows developer composite component in WYSIWYG way. It is a work-life balancer that simplifies development by providing rich components and flexible manipulation. All you need to do is creating flow diagram. Then implementing elegant yet simple component interface at late stage. And the most wonderful thing is all these can be done within eclipse.
+Xross editor is a system builder that allows developer composite component in WYSIWYG way. It is a work-life balancer that simplifies development by providing rich components and flexible manipulation. All you need to do is creating flow diagram. Then implementing elegant yet simple component interface at late stage. And the most wonderful thing is all these can be done within IDE, like Eclipse or IDEA.
 
 The diagram is not created just for fun, it is the real system. You can create runnable instance with it using the factory provided. And I know what you may worry about. Unlike other tools, it will not generate lots of helper code based on model file. Instead the factory parses the model file directly and creates instance follows Dependent Injection. In this way it avoid all the code sync and maintain confusion or problems we usually met with code generation.
 
