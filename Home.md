@@ -43,6 +43,7 @@ A node represents a single step which focus on do what. E.g. "convert input" or 
 
 1. Primary node: a class that implements processor, converter decorator, validator or locator interface.
 2. Reference node: a reference to another flow diagram or node.
+
 A structure represent a complex node that combine several nodes together.
 
 1. Chain node: a container that contains several nodes or structures. They will be invoked one by one as the defined sequence
