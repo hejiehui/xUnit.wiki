@@ -1,9 +1,10 @@
-# 设计思路
-任何一个系统，模块，处理单元的工作模式都可以简化为IPO模型，即把一定的输入通过模块定义的动作，转化为一定的输出：
+# Ideas behind the design 
 
-input --> process --> output。
+The working mode of any system, module, or processing unit can be simplified as an IPO model, which converts a certain input into a certain output through actions defined by the module:
 
-由于input和output从数据本身的属性来看没有本质区别，xunit把输入数据/输出数据统一抽象为Context接口。
+input --> process --> output
+
+Due to the fact that there is no essential difference between input and output based on the attributes of the data itself, Xunit abstracts the input/output data as an interface named Context .
 
 	package com.xrosstools.xunit;
 
@@ -11,15 +12,26 @@ input --> process --> output。
 	
 	}
 
-接着把输入到输出之间的转化行为定义为接口，这种接口称为行为组件。
 
-最基本的Converter接口，其工作就是把输入Context转化为输出Context。
+Next, the transformation behavior between input and output is defined as an interface, which is called behavior component.
 
-如果输入与输出是相同的具体类型（Context的具体实现类），则Converter接口可以简化为Processor接口。即仅仅接收输入Context，但没有返回值。Processor一般对输入的Context的内部属性做处理。
+The most basic Converter interface is to convert input Context into output Context.
 
-由于功能的划分，需要将多个行为组件组合成为更大的结构，这种结构称为结构组件。
+If the input and output are of the same specific type (the specific implementation class of Context), the Converter interface can be simplified as the Processor interface. That is, only receiving input Context without returning a value. Use Processor if you only need to process with properties of the input Context.
 
-将不同的Converter或Processor依次串联起来，让Context从第一个处理单元一直流动到最后一个处理单元，以此完成一系列动作，这种最基本的结构就是结构组件Chain。
+Due to the division of functions, it is necessary to combine multiple behavioral components into a larger structure, which is called structural components.
+
+Connect different Converters or Processors in sequence, allowing Context to flow from the first processing unit to the last processing unit, in order to complete a series of actions. The most basic structure is the structural component Chain.
+
+If you need to choose between two behavioral components, you need to make a judgment on the Context. This behavioral component that encapsulates the judgment is another variant of the Converter, the Validator. The validator performs a judgment operation on the Context and returns an output of Boolean type. With the Validator, it is possible to combine structural components such as BiBranch.
+
+Similarly, sometimes we need to choose between multiple behavioral components based on Context, and this component that encapsulates the selection behavior is another variant of Converter, Locator. The Locator identifies and evaluates the identifier of the Context, and returns an output of type String. With the Locator, you can combine it into a branch structure component.
+
+Based on the Validator and individual behavioral components, we can also construct While Loop and Do While Loop structural components to complete loop operations for pre or post conditional judgments.
+
+If you want to reuse an existing behavioral component, but the interface is different from what we need, you can use an adapter to adapt it
+
+If you want to modify a component, you can use the Decorator component. The behavior of the decorator is automatically consistent with the decorated component.
 
 如果需要在两个行为组件之间选择一个，则需要对Context进行判断，这种封装了判断的行为组件就是Converter的另外一个变种Validator。Validator对Context进行判断操作，返回的是一个Boolean类型的输出。有了Validator，即可以组合成BiBranch这种结构组件。
 
