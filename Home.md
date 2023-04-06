@@ -59,3 +59,16 @@ A structure represent a complex node that combine several nodes together.
 2. save the model file
 3. in your java code, create the system based on the model file with the xross factory class
 4. use the system you just created with the input
+
+# Checkout more
+## [Design and coponentrs instruction](https://github.com/hejiehui/xUnit/wiki/Design)
+
+## [Editor Usage](https://github.com/hejiehui/xUnit/wiki/Editor-Usage)
+
+## [Integration Guide](https://github.com/hejiehui/xUnit/wiki/Integration-Guide)
+
+## [Application and Feedback](https://github.com/hejiehui/xUnit/wiki/Application-and-Feedback)
+
+## [Guideline](https://github.com/hejiehui/xUnit/wiki/Guideline)
+
+## [Deme project](https://github.com/hejiehui/xUnit/tree/master/com.xrosstools.xunit.sample)
